@@ -13,10 +13,6 @@ env/
 # Jupyter Notebook
 .ipynb_checkpoints/
 
-# Dataset (Cora)
-data/
-datasets/
-
 # Environment Variables
 .env
 .env.*
