@@ -230,7 +230,10 @@ Refer to the notebook outputs for the results from the recorded run.
 -   Compare GCN with additional graph-learning approaches.
 -   Improve validation, input handling, and deployment monitoring.
 
-## License
+## Disclaimer
 
-Add a license file if you intend to publish this repository with an
-explicit open-source license.
+This project is developed for educational and research purposes to demonstrate the application of Graph Neural Networks in citation network analysis and research paper classification.
+
+The model is trained and evaluated using the publicly available Cora benchmark dataset. Predictions are based on learned patterns in the dataset and should not be considered authoritative classifications of research papers.
+
+The project is not intended to replace expert academic judgment.
